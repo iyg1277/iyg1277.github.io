@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ivan Yeo Kai Xuan | Portfolio</title>
+<meta name="claude:search" content="Personal digital portfolio of Ivan Yeo Kai Xuan, a computer networking student. Visitors browse education, projects and contact pages, using a menu or a clickable network diagram. Navy and teal network blueprint style.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1F33;--card:#12304D;--line:#2C557A;--fg:#F1F7FB;--mu:#A9C0D3;--ac:#38D6C4;--on:#06222A;color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+:root[data-theme="light"]{--bg:#F4F8FB;--card:#FFF;--line:#C9D9E6;--fg:#0B1F33;--mu:#456078;--ac:#08756A;--on:#FFF;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'Space Grotesk',system-ui,sans-serif}
+header,main{max-width:1100px;margin:auto;padding:20px}
+.wide{grid-column:1/-1}.mid{text-align:center}.ico{display:inline-block;background:var(--card);color:var(--ac);border-radius:12px;padding:10px 16px;font-size:22px;font-weight:700}
+footer{border-top:1px solid var(--line);background:var(--card);padding:32px 20px;margin-top:48px}footer>div{max-width:1060px;margin:auto}footer .grid a:not(.btn){display:block;text-decoration:none;color:var(--mu)}footer .grid a:not(.btn):hover{color:var(--ac)}footer .copy{border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+nav{display:flex;flex-wrap:wrap;gap:4px}nav a{color:var(--mu);text-decoration:none;padding:8px 10px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--ac);border-color:var(--ac)}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.1;margin:8px 0}h2{font-size:34px;margin:0 0 20px}h3{margin:0 0 6px}
+section{display:none;min-height:520px}section.on{display:block;animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+section.two.on{display:grid}.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+p{color:var(--mu)}a{color:var(--ac)}
+.btn{display:inline-block;background:var(--ac);color:var(--on);border:1px solid var(--ac);border-radius:14px;padding:11px 22px;font:700 15px 'Space Grotesk',sans-serif;cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+.btn.ghost{background:none;color:var(--fg);border-color:var(--line)}
+svg{width:100%}svg path{stroke:var(--line);stroke-width:2;fill:none;stroke-dasharray:6 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+svg circle{fill:var(--card);stroke:var(--ac);stroke-width:2}svg text{fill:var(--ac);font-size:13px;text-anchor:middle}
+svg a:hover circle,svg a:focus circle{fill:var(--line)}
+.time{border-left:2px solid var(--ac);padding-left:24px}.time .card{margin-bottom:18px}
+input,textarea{width:100%;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;margin:4px 0 14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><b style="color:var(--ac);font-size:22px">IYKX</b><nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#case-study">Case Study</a><a href="#achievements">Experience</a><a href="#contact">Contact</a></nav>
+<button class="btn ghost" id="theme">Light / Dark</button></header>
+<main>
+<section id="home" class="two">
+<div><p style="color:var(--ac)">Hello, I’m</p><h1>Ivan Yeo Kai Xuan</h1><p>BITC Computer Networking student at UTeM. I plan networks, build databases and write code.</p><a class="btn" href="#projects">View projects</a><a class="btn ghost" href="#contact">Contact me</a></div>
+<div><svg viewBox="0 0 420 340" aria-label="Network map: select a device to open a page">
+<path d="M210 60L90 170M210 60L330 170M90 170L60 280M90 170L170 280M330 170L330 280"/>
+<a href="#about"><circle cx="210" cy="60" r="46"/><text x="210" y="65">About</text></a>
+<a href="#education"><circle cx="90" cy="170" r="46"/><text x="90" y="175">Education</text></a>
+<a href="#projects"><circle cx="330" cy="170" r="46"/><text x="330" y="175">Projects</text></a>
+<a href="#case-study"><circle cx="55" cy="285" r="46"/><text x="55" y="290">Case study</text></a>
+<a href="#achievements"><circle cx="180" cy="285" r="46"/><text x="180" y="290">Work</text></a>
+<a href="#contact"><circle cx="330" cy="285" r="46"/><text x="330" y="290">Contact</text></a></svg><p style="text-align:center">Select a device to explore</p></div>
+<div class="wide mid"><h2>What I do</h2><div class="grid">
+<div><span class="ico" aria-hidden="true">⇄</span><h3>Network planning</h3><p>Planning network systems with Cisco and GNS3.</p></div>
+<div><span class="ico" aria-hidden="true">≣</span><h3>Databases</h3><p>Creating databases with MySQL and MongoDB.</p></div>
+<div><span class="ico" aria-hidden="true">&lt;/&gt;</span><h3>Programming</h3><p>Building a maintenance management system in C++.</p></div></div></div>
+<div class="wide grid"><div class="card"><h3>Featured projects</h3><p>See my programming, networking and database work.</p><a href="#projects">View projects →</a></div><div class="card"><h3>Skills and background</h3><p>Read about my skills and personal qualities.</p><a href="#about">Learn more →</a></div></div>
+</section>
+<section id="about"><h2>About me</h2><p>I am studying Computer Networking (BITC) at UTeM, with hands-on work in network planning, databases and C++.</p>
+<div class="grid"><div class="card"><h3>Networking</h3><p>Planning network systems with Cisco and GNS3.</p></div><div class="card"><h3>Databases</h3><p>Creating databases with MySQL and MongoDB.</p></div><div class="card"><h3>Programming</h3><p>C++ system development.</p></div></div>
+<h3 style="margin-top:28px">Personal qualities</h3><div class="grid"><div class="card"><h3>Hard-working</h3><p>I have worked as a clerk and a waiter during school breaks.</p></div><div class="card"><h3>Fast learner</h3><p>As a store clerk for 3 months, I learned to handle the system in just 2 weeks.</p></div><div class="card"><h3>Multilingual</h3><p>English, Malay and Chinese.</p></div></div></section>
+<section id="education"><h2>Academic history</h2><div class="time">
+<div class="card"><h3>UTeM · BITC Computer Networking</h3><p>2025 to present</p></div>
+<div class="card"><h3>STPM · 3.42</h3><p>SMK Tun Tuah · 2024</p></div>
+<div class="card"><h3>SPM · 4A, 3B+, 2B</h3><p>SMK Gajah Berang · 2022</p></div></div></section>
+<section id="projects"><h2>My work</h2>
+<div><button class="btn" data-f="all">All</button><button class="btn ghost" data-f="net">Networking</button><button class="btn ghost" data-f="code">Programming</button><button class="btn ghost" data-f="db">Database</button></div>
+<div class="grid" style="margin-top:14px">
+<div class="card" data-t="code db"><h3>Hostel Maintenance Management System</h3><p>C++ console application with a MySQL database.</p><a href="#case-study">Read case study</a></div>
+<div class="card" data-t="net"><h3>LAN design (group project)</h3><p>Router, switches, VLANs and an IT server simulated in GNS3.</p></div>
+<div class="card" data-t="db"><h3>[Database project]</h3><p>[Describe your MySQL or MongoDB work]</p></div></div></section>
+<section id="case-study"><h2>Case study: Hostel Maintenance System</h2><div class="grid">
+<div class="card"><h3>Problem</h3><p>[What was difficult about handling hostel maintenance requests?]</p></div>
+<div class="card"><h3>Solution</h3><p>A C++ console system connected to a MySQL database through XAMPP, using MySQL Connector/C++.</p></div>
+<div class="card"><h3>My role</h3><p>[What you designed and coded]</p></div>
+<div class="card"><h3>What I learned</h3><p>[Two or three lessons]</p></div></div>
+<p class="card" style="margin-top:18px;text-align:center">[Add screenshots or a short demo video here]</p></section>
+<section id="achievements"><h2>Work experience</h2><div class="grid"><div class="card"><h3>Store clerk</h3><p>3 months. Learned to handle the store system within 2 weeks.</p></div><div class="card"><h3>Waiter</h3><p>Part-time work during school breaks.</p></div></div></section>
+<section id="contact" class="two"><div><h2>Contact me</h2><p>Email: <a href="mailto:ivanyeo011@gmail.com">ivanyeo011@gmail.com</a><br>LinkedIn: <a href="https://www.linkedin.com/in/ivan-yeo-53250533b" target="_blank" rel="noopener">ivan-yeo-53250533b</a><br>GitHub: <a href="https://github.com/iyg1277" target="_blank" rel="noopener">iyg1277</a><br>Location: Melaka</p></div>
+<form class="card" id="f"><label>Name<input required></label><label>Email<input type="email" required></label><label>Message<textarea rows="4" required></textarea></label><button class="btn">Send message</button><p id="ok" role="status"></p></form></section>
+</main>
+<footer><div><div class="grid">
+<div><h3>About</h3><p>A computer networking student at UTeM who is hard-working and quick to learn.</p></div>
+<div><h3>Quick links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#case-study">Case Study</a><a href="#achievements">Experience</a><a href="#contact">Contact</a></div>
+<div><h3>Connect</h3><a class="btn ghost" href="https://github.com/iyg1277" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/ivan-yeo-53250533b" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="mailto:ivanyeo011@gmail.com">Email</a><p>Feel free to get in touch.</p></div></div>
+<p class="copy">© 2026 Ivan Yeo Kai Xuan. All rights reserved.</p></div></footer>
+<script>
+const all=[...document.querySelectorAll('section')];
+function show(){const id=all.some(s=>'#'+s.id===location.hash)?location.hash.slice(1):'home';
+all.forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+document.getElementById('theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light'};
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('ghost',x!==b));
+document.querySelectorAll('[data-t]').forEach(c=>c.hidden=b.dataset.f!=='all'&&!c.dataset.t.includes(b.dataset.f))});
+document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.reset();document.getElementById('ok').textContent='Form checked. This is a prototype, so no message was sent.'};
+</script>
+</body>
+</html>
