@@ -18,8 +18,8 @@ nav a:hover,nav a[aria-current]{color:var(--ac);border-color:var(--ac)}
 h1{font-size:clamp(38px,7vw,62px);line-height:1.1;margin:8px 0}h2{font-size:34px;margin:0 0 20px}h3{margin:0 0 6px}
 section{display:none;min-height:520px}section.on{display:block;animation:in .4s}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
-section.two.on{display:grid}.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+section.two.on{display:grid}.two{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:32px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .2s}
 .card:hover{transform:translateY(-4px);border-color:var(--ac)}
 p{color:var(--mu)}a{color:var(--ac)}
@@ -38,11 +38,32 @@ img{max-width:100%;display:block}figure{margin:0}#up{position:fixed;right:20px;b
 body{display:flex;flex-direction:column;min-height:100vh}header,main{width:100%}body>header{margin:0 auto}body>main{flex:1 0 auto;margin:0 auto}
 .me{width:240px;height:240px;border-radius:50%;border:3px solid var(--ac)}.zoom{background:none;border:0;padding:0;cursor:zoom-in;width:100%}.zoom img{width:100%;border-radius:8px}dialog{max-width:95vw;background:var(--card);border:1px solid var(--ac);border-radius:12px}dialog::backdrop{background:#000c}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;background:var(--bg)}.tag{display:inline-block;border:1px solid var(--line);color:var(--ac);border-radius:8px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px}.thumb{width:100%;height:160px;object-fit:cover;object-position:top left;border-radius:8px;margin-bottom:12px}
+/* Phones and small tablets */
+#menu{display:none}a{overflow-wrap:anywhere}video{max-width:100%}
+@media(max-width:820px){
+header{padding:10px 16px;gap:8px}main{padding:16px}
+#logo{margin-right:auto}
+#menu{display:inline-block}header .btn{margin:0;padding:9px 14px;min-height:44px}
+#theme{order:2}#menu{order:3}
+nav{order:4;display:none;width:100%;flex-direction:column;max-height:65vh;overflow-y:auto}
+nav.open{display:flex}nav a{padding:11px 8px}
+h2{font-size:27px}section{min-height:0}
+.me{width:180px;height:180px;margin:0 auto}
+#home>div:first-child{text-align:center}
+svg text{font-size:15px}
+.card{padding:18px}.tag[style]{float:none!important}
+footer .grid a:not(.btn){padding:8px 0}
+footer{padding-bottom:88px}
+#up{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));font-size:0;padding:10px 16px}#up::after{content:"↑";font-size:20px}
+dialog{padding:10px;max-height:90vh}dialog img{width:700px;max-width:none}
+}
+@media(hover:none){.card:hover{transform:none}}
 </style>
 </head>
 <body>
-<header><a id="logo" href="#home" title="Back to Home" aria-label="IYKX, back to Home" onclick="scrollTo(0,0)" style="color:var(--ac);font-size:22px;font-weight:700;text-decoration:none">IYKX</a><nav>
+<header><a id="logo" href="#home" title="Back to Home" aria-label="IYKX, back to Home" onclick="scrollTo(0,0)" style="color:var(--ac);font-size:22px;font-weight:700;text-decoration:none">IYKX</a><nav id="nav">
 <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#case-study">Case Study</a><a href="#achievements">Experience</a><a href="#contact">Contact</a></nav>
+<button class="btn ghost" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <button class="btn ghost" id="theme">Light / Dark</button></header>
 <main>
 <section id="home" class="two">
@@ -89,7 +110,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;background:var
 <div><h3>Quick links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#case-study">Case Study</a><a href="#achievements">Experience</a><a href="#contact">Contact</a></div>
 <div><h3>Connect</h3><a class="btn ghost" href="https://github.com/iyg1277" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/ivan-yeo-53250533b" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="mailto:ivanyeo011@gmail.com">Email</a><p>Feel free to get in touch.</p></div></div>
 <p class="copy">© 2026 Ivan Yeo Kai Xuan. All rights reserved.</p></div></footer>
-<button class="btn" id="up" hidden>↑ Back to top</button>
+<button class="btn" id="up" aria-label="Back to top" hidden>↑ Back to top</button>
 <script>const up=document.getElementById('up');addEventListener('scroll',()=>up.hidden=scrollY<200);up.onclick=()=>scrollTo({top:0,behavior:'smooth'});</script>
 <dialog id="big"><form method="dialog"><button class="btn">Close</button></form><img alt=""></dialog>
 <script>
@@ -98,6 +119,11 @@ function show(){const id=all.some(s=>'#'+s.id===location.hash)?location.hash.sli
 all.forEach(s=>s.classList.toggle('on',s.id===id));
 document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
 addEventListener('hashchange',show);
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('hashchange',()=>setMenu(false));
 const big=document.getElementById('big');document.querySelectorAll('.zoom img').forEach(i=>i.parentNode.onclick=()=>{const v=big.querySelector('img');v.src=i.src;v.alt=i.alt;big.showModal()});show();
 document.getElementById('theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light'};
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('ghost',x!==b));
